@@ -116,7 +116,7 @@ void saveAndPrint() {
   robbyPage[41] = "..................................................................................";
   robbyPage[42] = " ";
   robbyPage[43] = " ";
-  robbyPage[44] = "Information gathered from the USA CIA Factbook 2007, Swivel, NationMaster, WHO, UNICEF, and various other statistical data collection agencies.";
+  robbyPage[44] = "Information gathered from the USA CIA Factbook 2026, Swivel, NationMaster, WHO, UNICEF, and various other statistical data collection agencies.";
   robbyPage[45] = "Skin tone averaged using Von Luchran's chromatic scale for pigmentation. Data compiled using customized algorithm based on Monte Carlo method of randomization.";
 
 

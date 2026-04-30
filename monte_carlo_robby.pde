@@ -3,7 +3,7 @@
 //    ROBBY THE RACIST ROBOT                                                                                  //
 //    Created by David Steele Overholt                                                                        //
 //    Introduction to Computational Media                                                                     //
-//    December 2007                                                                                           //
+//    December 2026                                                                                           //
 //    Randomization modified from Daniel Shiffman's Monte Carlo algorithm: http://www.shiffman.net            //
 //                                                                                                            //
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////
@@ -57,7 +57,7 @@ String[] rank = new String[11];
 
 int d = day();    // Values from 1 - 31
 int m = month();  // Values from 1 - 12
-int y = year();   // 2003, 2004, 2005, etc.
+int y = year();   // 2024, 2025, 2026, etc.
 
 String timeDate = "DATE: " + m + "/" + d + "/" + y + "\n\n";
 
